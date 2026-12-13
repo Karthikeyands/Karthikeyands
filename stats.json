@@ -1,0 +1,51 @@
+{
+  "updated": "2026-12-13",
+  "totals": {
+    "commits": 2222,
+    "pullRequests": 70,
+    "mergedPullRequests": 67,
+    "repositories": 21
+  },
+  "languages": [
+    {
+      "name": "JavaScript",
+      "color": "#f1e05a",
+      "size": 3149372
+    },
+    {
+      "name": "TypeScript",
+      "color": "#3178c6",
+      "size": 2462961
+    },
+    {
+      "name": "HTML",
+      "color": "#e34c26",
+      "size": 144678
+    },
+    {
+      "name": "CSS",
+      "color": "#663399",
+      "size": 137025
+    },
+    {
+      "name": "Go",
+      "color": "#00ADD8",
+      "size": 85005
+    },
+    {
+      "name": "C",
+      "color": "#555555",
+      "size": 9376
+    },
+    {
+      "name": "Swift",
+      "color": "#F05138",
+      "size": 6355
+    },
+    {
+      "name": "SQL",
+      "color": "#e38c00",
+      "size": 629
+    }
+  ]
+}

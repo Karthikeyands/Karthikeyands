@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="240" viewBox="0 0 980 240" role="img" aria-labelledby="title desc">
+  <title id="title">Karthikeyan D</title>
+  <desc id="desc">Full Stack Developer: web, mobile, backend, cloud and IoT</desc>
+  <style>
+    text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; }
+    .glow-a { animation: drift-a 18s ease-in-out infinite alternate; }
+    .glow-b { animation: drift-b 22s ease-in-out infinite alternate; }
+    .cursor { animation: blink 1.1s steps(1) infinite; }
+    @keyframes drift-a { to { transform: translate(70px, 25px); } }
+    @keyframes drift-b { to { transform: translate(-80px, -20px); } }
+    @keyframes blink { 50% { fill-opacity: 0; } }
+    @media (prefers-reduced-motion: reduce) { .glow-a, .glow-b, .cursor { animation: none; } }
+  </style>
+  <defs>
+    <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#f3f6fa"/>
+    </linearGradient>
+    <radialGradient id="glow-a">
+      <stop offset="0" stop-color="#54aeff" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#54aeff" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow-b">
+      <stop offset="0" stop-color="#c297ff" stop-opacity="0.26"/>
+      <stop offset="1" stop-color="#c297ff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="name" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#1f2328"/>
+      <stop offset="0.55" stop-color="#0969da"/>
+      <stop offset="1" stop-color="#8250df"/>
+    </linearGradient>
+    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#d1d9e0"/>
+    </pattern>
+    <clipPath id="frame"><rect width="980" height="240" rx="12"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="980" height="240" fill="url(#panel)"/>
+    <rect width="980" height="240" fill="url(#dots)" opacity="0.6"/>
+    <circle class="glow-a" cx="170" cy="30" r="270" fill="url(#glow-a)"/>
+    <circle class="glow-b" cx="820" cy="230" r="290" fill="url(#glow-b)"/>
+  </g>
+  <rect x="0.5" y="0.5" width="979" height="239" rx="11.5" fill="none" stroke="#d1d9e0"/>
+  <text x="490" y="66" text-anchor="middle" font-size="13" font-weight="600" letter-spacing="3" fill="#59636e">HI THERE, I'M</text>
+  <text x="490" y="124" text-anchor="middle" font-size="54" font-weight="800" fill="url(#name)">Karthikeyan D</text>
+  <text x="490" y="160" text-anchor="middle" font-size="21" font-weight="500" fill="#424a53">Full Stack Developer<tspan class="cursor" fill="#0969da" font-weight="300"> |</tspan></text>
+  <rect x="296.5" y="184" width="55" height="28" rx="14" fill="#ffffff" fill-opacity="0.85" stroke="#d1d9e0"/>
+  <text x="324" y="202.5" text-anchor="middle" font-size="13" font-weight="600" fill="#24292f">Web</text>
+  <rect x="361.5" y="184" width="79" height="28" rx="14" fill="#ffffff" fill-opacity="0.85" stroke="#d1d9e0"/>
+  <text x="401" y="202.5" text-anchor="middle" font-size="13" font-weight="600" fill="#24292f">Mobile</text>
+  <rect x="450.5" y="184" width="87" height="28" rx="14" fill="#ffffff" fill-opacity="0.85" stroke="#d1d9e0"/>
+  <text x="494" y="202.5" text-anchor="middle" font-size="13" font-weight="600" fill="#24292f">Backend</text>
+  <rect x="547.5" y="184" width="71" height="28" rx="14" fill="#ffffff" fill-opacity="0.85" stroke="#d1d9e0"/>
+  <text x="583" y="202.5" text-anchor="middle" font-size="13" font-weight="600" fill="#24292f">Cloud</text>
+  <rect x="628.5" y="184" width="55" height="28" rx="14" fill="#ffffff" fill-opacity="0.85" stroke="#d1d9e0"/>
+  <text x="656" y="202.5" text-anchor="middle" font-size="13" font-weight="600" fill="#24292f">IoT</text>
+</svg>
