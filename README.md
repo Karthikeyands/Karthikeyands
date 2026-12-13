@@ -23,9 +23,9 @@ I'm a full-stack developer who likes building products end to end, from the data
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,js,py,c,cpp,react,nextjs,tailwind,nodejs,express,fastapi,postgres,mongodb,mysql,aws,gcp,firebase,docker,git,postman&perline=10&theme=dark">
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=ts,js,py,c,cpp,react,nextjs,tailwind,nodejs,express,fastapi,postgres,mongodb,mysql,aws,gcp,firebase,docker,git,postman&perline=10&theme=light">
-    <img alt="TypeScript, JavaScript, Python, C, C++, React, Next.js, Tailwind CSS, Node.js, Express, FastAPI, PostgreSQL, MongoDB, MySQL, AWS, GCP, Firebase, Docker, Git and Postman" src="https://skillicons.dev/icons?i=ts,js,py,c,cpp,react,nextjs,tailwind,nodejs,express,fastapi,postgres,mongodb,mysql,aws,gcp,firebase,docker,git,postman&perline=10&theme=dark">
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts%2Cjs%2Cpy%2Cc%2Ccpp%2Creact%2Cnextjs%2Ctailwind%2Cnodejs%2Cexpress%2Cfastapi%2Cpostgres%2Cmongodb%2Cmysql%2Caws%2Cgcp%2Cfirebase%2Cdocker%2Cgit%2Cpostman&perline=10&theme=dark">
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=ts%2Cjs%2Cpy%2Cc%2Ccpp%2Creact%2Cnextjs%2Ctailwind%2Cnodejs%2Cexpress%2Cfastapi%2Cpostgres%2Cmongodb%2Cmysql%2Caws%2Cgcp%2Cfirebase%2Cdocker%2Cgit%2Cpostman&perline=10&theme=light">
+    <img alt="TypeScript, JavaScript, Python, C, C++, React, Next.js, Tailwind CSS, Node.js, Express, FastAPI, PostgreSQL, MongoDB, MySQL, AWS, GCP, Firebase, Docker, Git and Postman" src="https://skillicons.dev/icons?i=ts%2Cjs%2Cpy%2Cc%2Ccpp%2Creact%2Cnextjs%2Ctailwind%2Cnodejs%2Cexpress%2Cfastapi%2Cpostgres%2Cmongodb%2Cmysql%2Caws%2Cgcp%2Cfirebase%2Cdocker%2Cgit%2Cpostman&perline=10&theme=dark">
   </picture>
 </p>
 
