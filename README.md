@@ -94,7 +94,9 @@ I'm a Full Stack Developer pursuing my **B.Tech in Computer Science & Engineerin
 
 ## 📊 GitHub Stats
 
-<img height="170em" src="https://github-readme-stats.vercel.app/api?username=Karthikeyands&show_icons=true&hide_border=true&count_private=true"/>
+![Total commits, all time: 2,220+](https://img.shields.io/badge/Total_Commits_(All_Time)-2%2C220%2B-2F80ED?style=for-the-badge&logo=github&logoColor=white)
+
+<img height="170em" src="https://github-readme-stats.vercel.app/api?username=Karthikeyands&show_icons=true&hide_border=true&count_private=true&hide=commits,contribs"/>
 <img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Karthikeyands&layout=compact&hide_border=true"/>
 
 </div>
