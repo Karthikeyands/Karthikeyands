@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="150" viewBox="0 0 980 150" role="img" aria-labelledby="title">
+<title id="title">Most used languages: JavaScript 52.5%, TypeScript 41.1%, HTML 2.4%, CSS 2.3%, Go 1.4%, C 0.2%, Swift 0.1%</title>
+<style>text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; }</style>
+<defs><clipPath id="bar"><rect x="24" y="58" width="932" height="12" rx="6"/></clipPath></defs>
+<rect x="0.5" y="0.5" width="979" height="149" rx="10" fill="#ffffff" stroke="#d1d9e0"/>
+<text x="24" y="38" font-size="18" font-weight="600" fill="#0969da" text-anchor="start">Most Used Languages</text>
+<text x="956" y="38" font-size="12" font-weight="400" fill="#818b98" text-anchor="end">Across 21 repositories, private ones included</text>
+<g clip-path="url(#bar)"><rect x="24.00" y="58" width="487.58" height="12" fill="#f1e05a"/><rect x="513.58" y="58" width="380.87" height="12" fill="#3178c6"/><rect x="896.45" y="58" width="20.49" height="12" fill="#e34c26"/><rect x="918.94" y="58" width="19.30" height="12" fill="#663399"/><rect x="940.24" y="58" width="11.21" height="12" fill="#00ADD8"/><rect x="953.46" y="58" width="1.00" height="12" fill="#555555"/><rect x="954.91" y="58" width="1.09" height="12" fill="#F05138"/></g>
+<circle cx="30" cy="99.5" r="5.5" fill="#f1e05a"/><text x="43" y="104" font-size="13" font-weight="600" fill="#1f2328">JavaScript <tspan font-weight="400" fill="#59636e">52.5%</tspan></text>
+<circle cx="263" cy="99.5" r="5.5" fill="#3178c6"/><text x="276" y="104" font-size="13" font-weight="600" fill="#1f2328">TypeScript <tspan font-weight="400" fill="#59636e">41.1%</tspan></text>
+<circle cx="496" cy="99.5" r="5.5" fill="#e34c26"/><text x="509" y="104" font-size="13" font-weight="600" fill="#1f2328">HTML <tspan font-weight="400" fill="#59636e">2.4%</tspan></text>
+<circle cx="729" cy="99.5" r="5.5" fill="#663399"/><text x="742" y="104" font-size="13" font-weight="600" fill="#1f2328">CSS <tspan font-weight="400" fill="#59636e">2.3%</tspan></text>
+<circle cx="30" cy="127.5" r="5.5" fill="#00ADD8"/><text x="43" y="132" font-size="13" font-weight="600" fill="#1f2328">Go <tspan font-weight="400" fill="#59636e">1.4%</tspan></text>
+<circle cx="263" cy="127.5" r="5.5" fill="#555555"/><text x="276" y="132" font-size="13" font-weight="600" fill="#1f2328">C <tspan font-weight="400" fill="#59636e">0.2%</tspan></text>
+<circle cx="496" cy="127.5" r="5.5" fill="#F05138"/><text x="509" y="132" font-size="13" font-weight="600" fill="#1f2328">Swift <tspan font-weight="400" fill="#59636e">0.1%</tspan></text>
+</svg>
